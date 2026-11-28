@@ -1,7 +1,24 @@
 {
-  "updated": "2026-11-28T07:49:14.082Z",
-  "count": 10,
+  "updated": "2026-11-28T20:02:37.338Z",
+  "count": 11,
   "jobs": [
+    {
+      "id": "coinbase-brand-partnership-associate-esports-gaming-internet-culture-uk",
+      "title": "Brand Partnership Associate - esports, Gaming & Internet Culture",
+      "company": "Coinbase",
+      "location": "UK",
+      "region": "",
+      "remote": false,
+      "level": "Junior",
+      "language": false,
+      "discipline": "Other",
+      "salaryMin": null,
+      "salaryMax": null,
+      "posted": "2026-11-28T15:00:23.000Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/5981871445?utm_medium=api&utm_source=47351df2",
+      "source": "Adzuna",
+      "description": "Owns coordination and operational execution across the company's gaming and crypto portfolio including partnerships with gaming companies and creators. What you will do Develop and maintain relationships with gaming partners and support brand initiatives Support GTM strategy for marquee moments and build season recaps What they look for 2 years of experience in esports, gaming marketing, or…"
+    },
     {
       "id": "realityjam-junior-game-developer-uk",
       "title": "Junior Game Developer",
