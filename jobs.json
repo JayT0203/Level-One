@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-04T07:56:31.452Z",
-  "count": 13,
+  "updated": "2026-12-04T20:51:19.214Z",
+  "count": 14,
   "jobs": [
     {
-      "id": "universally-speaking-french-games-tester-in-liverpool-liverpool-merseyside",
-      "title": "French Games Tester in Liverpool",
+      "id": "universally-speaking-german-games-tester-in-liverpool-liverpool-merseyside",
+      "title": "German Games Tester in Liverpool",
       "company": "Universally Speaking",
       "location": "Liverpool, Merseyside",
       "region": "North West England",
@@ -14,10 +14,27 @@
       "discipline": "QA",
       "salaryMin": null,
       "salaryMax": null,
-      "posted": "2026-12-02T16:26:28.000Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/5986458257?utm_medium=api&utm_source=47351df2",
+      "posted": "2026-12-04T12:42:35.000Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989540420?utm_medium=api&utm_source=47351df2",
       "source": "Adzuna",
-      "description": "Love Games? Bi/multi lingual in languages? Join US Universally Speaking (US) is a world-class partner to the games industry – its on US to make sure the game is ready for release. Our customers trust US to make sure that their amazing Indie or AAA games are perfect before they are made available to gamers. We are excited to announce that following our 11 years of success in the UK we are opening…"
+      "description": "Play it. Break it. Perfect it. At Universally Speaking, you don’t just play games you make them flawless. We’re looking for linguistic perfectionists who live for precision and care deeply about great gaming experiences. You’ll dive into new worlds, spot every linguistic bug, and make sure every word, phrase, and line feels right. It’s hands-on, it’s fast-paced, and it’s all about ensuring…"
+    },
+    {
+      "id": "1010-games-qa-tester-newton-frodsham",
+      "title": "QA Tester",
+      "company": "1010 Games",
+      "location": "Newton, Frodsham",
+      "region": "North West England",
+      "remote": false,
+      "level": "Junior",
+      "language": false,
+      "discipline": "QA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "posted": "2026-12-04T10:18:35.000Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/5989415916?utm_medium=api&utm_source=47351df2",
+      "source": "Adzuna",
+      "description": "About Us 10:10 Games is an independent development studio based in the heart of Warrington, UK. 10:10 Games saw its first release in 2024 with Funko Fusion and is now gearing up for future growth with new and exciting IPs. At 10:10 Games, we strongly believe in internal development. We have review pathways that allow us to help everyone reach the next stage of their career with our promotion…"
     },
     {
       "id": "noir-net-developer-graduate-junior-monument-central-london",
