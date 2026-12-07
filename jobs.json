@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T20:31:47.374Z",
-  "count": 14,
+  "updated": "2026-12-07T08:11:08.205Z",
+  "count": 12,
   "jobs": [
     {
       "id": "universally-speaking-german-games-tester-in-liverpool-liverpool-merseyside",
@@ -188,40 +188,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/5963796474?utm_medium=api&utm_source=47351df2",
       "source": "Adzuna",
       "description": "Job Description This role is based 5 days a week at our Shirebrook HQ The Role As a Trainee Commercial Manager, you'll play a key role in driving the performance of some of the biggest names in gaming and collectibles. Working across categories including video games, consoles, accessories and trading cards, you'll support the planning, launch and ongoing performance of products both in-store and…"
-    },
-    {
-      "id": "testronic-lqa-game-tester-with-dutch-london-uk",
-      "title": "LQA Game Tester with Dutch",
-      "company": "Testronic",
-      "location": "London, UK",
-      "region": "London",
-      "remote": false,
-      "level": "Junior",
-      "language": true,
-      "discipline": "QA",
-      "salaryMin": null,
-      "salaryMax": null,
-      "posted": "2026-11-06T11:23:04.000Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/5955542540?utm_medium=api&utm_source=47351df2",
-      "source": "Adzuna",
-      "description": "Testronic is a global leader in Quality Assurance and technology services for the games and entertainment industries. We work with some of the world's leading game developers and publishers, providing Functional QA, Compliance QA, Localization QA, Compatibility QA, and other specialized services. With diverse teams across Europe, Asia, and North America, we foster an inclusive, collaborative…"
-    },
-    {
-      "id": "tencent-llm-agent-research-intern-london-uk",
-      "title": "LLM & Agent Research Intern",
-      "company": "Tencent",
-      "location": "London, UK",
-      "region": "London",
-      "remote": true,
-      "level": "Intern",
-      "language": false,
-      "discipline": "Other",
-      "salaryMin": null,
-      "salaryMax": null,
-      "posted": "2026-11-06T08:51:22.000Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/5955440138?utm_medium=api&utm_source=47351df2",
-      "source": "Adzuna",
-      "description": "Business Unit LIGHTSPEED STUDIOS is made up of passionate players who advance the art & science of game development through great stories, great gameplay, and advanced technology. We are focused on bringing next generation experiences to gamers who want to enjoy them anywhere, anytime, across multiple genres and devices. About the Hiring Team Lightspeed Tech Center is a R&D department under…"
     },
     {
       "id": "bulkhead-junior-environment-artist-derby",
