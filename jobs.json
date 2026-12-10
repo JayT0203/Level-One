@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-10T03:01:32.380Z",
-  "count": 13,
+  "updated": "2026-12-10T22:43:44.821Z",
+  "count": 14,
   "jobs": [
+    {
+      "id": "light-wonder-associate-software-qa-engineer-uk",
+      "title": "Associate Software QA Engineer",
+      "company": "Light & Wonder",
+      "location": "UK",
+      "region": "",
+      "remote": false,
+      "level": "Junior",
+      "language": false,
+      "discipline": "QA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "posted": "2026-12-10T10:23:31.000Z",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5997278502?se=0EIqF-v08RGjsIyfE7cwoQ&utm_medium=api&utm_source=47351df2&v=43D6A8125C10537574D6D28DAB51DD2FCBB3FCD8",
+      "source": "Adzuna",
+      "description": "Gaming: Welcome to the world of land-based gaming. At Light & Wonder, it’s all about the games, and our Gaming team builds cutting-edge technology, products, and content for the most iconic casinos and operators across the globe. Position Summary Join our Content QA team in Manchester and help ensure our games are ready for players around the world. Working alongside developers and Senior…"
+    },
     {
       "id": "rezzil-junior-unity-developer-mobile-hulme-manchester",
       "title": "Junior Unity Developer (Mobile)",
@@ -83,7 +100,7 @@
       "salaryMin": 35000,
       "salaryMax": 45000,
       "posted": "2026-11-30T13:26:55.000Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5983373000?se=iKu310X08RGlS_ufbkt3EA&utm_medium=api&utm_source=47351df2&v=350D35717EEEA9339B1D8BC7D190FCF453C57942",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5983373000?se=BAHFDOv08RGBrfxuD8kt6Q&utm_medium=api&utm_source=47351df2&v=350D35717EEEA9339B1D8BC7D190FCF453C57942",
       "source": "Adzuna",
       "description": ".NET Developer, Graduate / Junior - Computer Gaming Company - London (Tech stack: Graduate / Junior .NET Developer, .NET 10.0, ASP.NET Core, C# 14, Azure, Angular 21, Vue.js, TypeScript, Multithreading, RESTful, ASP.NET Core Web API, EF Core 10.0, Programmer, Full Stack Engineer, Architect, Graduate / Junior .NET Developer) Having sold over 100 million games consoles and over 500 million games…"
     },
@@ -173,23 +190,6 @@
       "description": "A registered apprenticeship that ends with a certificate and prepares you for a Unity Associate exam. Work spans gameplay programming, modelling and tech art on a shipped multiplayer project. What you will do Write basic gameplay code for story-driven content using existing systems in Unity Create, optimize and render 3D assets, mostly from an existing asset library Implement, test and debug…"
     },
     {
-      "id": "moelis-investment-banking-associate-real-estate-gaming-lodging-leisure-new-york-lincoln",
-      "title": "Investment Banking Associate, Real Estate, Gaming, Lodging & Leisure",
-      "company": "Moelis",
-      "location": "New York, Lincoln",
-      "region": "East Midlands",
-      "remote": false,
-      "level": "Junior",
-      "language": false,
-      "discipline": "Other",
-      "salaryMin": null,
-      "salaryMax": null,
-      "posted": "2026-11-25T15:05:34.000Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/5978572514?utm_medium=api&utm_source=47351df2",
-      "source": "Adzuna",
-      "description": "The right person is an experienced banker who can own financial models and guide junior analysts while working directly with senior bankers and clients. What you will do Build and review valuation models like DCF and LBOs Analyze sector trends to support client recommendations Prepare presentations and transaction documents for clients Support execution of M&An and financing deals Direct and…"
-    },
-    {
       "id": "the-pok-mon-company-associate-product-marketing-manager-video-games-london-uk",
       "title": "Associate Product Marketing Manager, Video Games",
       "company": "The Pokémon Company",
@@ -205,6 +205,23 @@
       "url": "https://www.adzuna.co.uk/jobs/details/5971452725?utm_medium=api&utm_source=47351df2",
       "source": "Adzuna",
       "description": "Get to know The Pokémon Company International The Pokémon Company International manages the Pokémon property outside of Asia and is responsible for brand management, licensing and marketing, the Pokémon Trading Card Game, the animated TV series, home entertainment, and the official Pokémon website. Pokémon was launched in Japan in 1996 and today is one of the most popular children’s entertainment…"
+    },
+    {
+      "id": "frasers-group-trainee-commercial-manager-game-shirebrook-mansfield",
+      "title": "Trainee Commercial Manager - GAME",
+      "company": "Frasers Group",
+      "location": "Shirebrook, Mansfield",
+      "region": "East Midlands",
+      "remote": false,
+      "level": "Trainee",
+      "language": false,
+      "discipline": "Other",
+      "salaryMin": null,
+      "salaryMax": null,
+      "posted": "2026-11-13T01:10:04.000Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/5963796474?utm_medium=api&utm_source=47351df2",
+      "source": "Adzuna",
+      "description": "Job Description This role is based 5 days a week at our Shirebrook HQ The Role As a Trainee Commercial Manager, you'll play a key role in driving the performance of some of the biggest names in gaming and collectibles. Working across categories including video games, consoles, accessories and trading cards, you'll support the planning, launch and ongoing performance of products both in-store and…"
     },
     {
       "id": "bulkhead-junior-environment-artist-derby",
