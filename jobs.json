@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T13:56:45.030Z",
-  "count": 14,
+  "updated": "2026-12-16T08:34:23.719Z",
+  "count": 12,
   "jobs": [
     {
       "id": "noir-net-developer-graduate-junior-monument-central-london",
@@ -49,26 +49,9 @@
       "salaryMin": 27000,
       "salaryMax": 27000,
       "posted": "2026-12-10T10:23:31.000Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/5997278502?se=yFGMTI_48RG7p-PTX2Nl-w&utm_medium=api&utm_source=47351df2&v=43D6A8125C10537574D6D28DAB51DD2FCBB3FCD8",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/5997278502?se=VrJXbiv58RGqHfzX757Zeg&utm_medium=api&utm_source=47351df2&v=43D6A8125C10537574D6D28DAB51DD2FCBB3FCD8",
       "source": "Adzuna",
       "description": "Gaming: Welcome to the world of land-based gaming. At Light & Wonder, it’s all about the games, and our Gaming team builds cutting-edge technology, products, and content for the most iconic casinos and operators across the globe. Position Summary Join our Content QA team in Manchester and help ensure our games are ready for players around the world. Working alongside developers and Senior…"
-    },
-    {
-      "id": "rezzil-junior-unity-developer-mobile-hulme-manchester",
-      "title": "Junior Unity Developer (Mobile)",
-      "company": "Rezzil",
-      "location": "Hulme, Manchester",
-      "region": "North West England",
-      "remote": false,
-      "level": "Junior",
-      "language": false,
-      "discipline": "Programming",
-      "salaryMin": null,
-      "salaryMax": null,
-      "posted": "2026-12-09T01:31:06.000Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/5995282689?utm_medium=api&utm_source=47351df2",
-      "source": "Adzuna",
-      "description": "About Rezzil: Rezzil creates innovative sports technology products across performance, gaming and broadcast. Our products serve professional teams, athletes, broadcasters and consumers, spanning VR, mobile, console and real-time 3D experiences. Our exar.live platform provides the ingest and data transport infrastructure for live sports data, powering our own analysis tools, broadcast solutions,…"
     },
     {
       "id": "lighthouse-games-qa-tools-tester-lillington-leamington-spa",
@@ -86,23 +69,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/5993220007?utm_medium=api&utm_source=47351df2",
       "source": "Adzuna",
       "description": "Lighthouse Games is a new AAA studio in Leamington Spa. We are defined by our pedigree of talent, and serious ambition to build a new best-in-class game. When you join us at Lighthouse, you will be able to create the best work of your career, in an environment that feels truly collaborative. You will learn from the best, and work alongside the future greats of the gaming industry. As a QA Tester…"
-    },
-    {
-      "id": "universally-speaking-german-games-tester-in-liverpool-liverpool-merseyside",
-      "title": "German Games Tester in Liverpool",
-      "company": "Universally Speaking",
-      "location": "Liverpool, Merseyside",
-      "region": "North West England",
-      "remote": false,
-      "level": "Junior",
-      "language": true,
-      "discipline": "QA",
-      "salaryMin": null,
-      "salaryMax": null,
-      "posted": "2026-12-04T12:42:35.000Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/5989540420?utm_medium=api&utm_source=47351df2",
-      "source": "Adzuna",
-      "description": "Play it. Break it. Perfect it. At Universally Speaking, you don’t just play games you make them flawless. We’re looking for linguistic perfectionists who live for precision and care deeply about great gaming experiences. You’ll dive into new worlds, spot every linguistic bug, and make sure every word, phrase, and line feels right. It’s hands-on, it’s fast-paced, and it’s all about ensuring…"
     },
     {
       "id": "1010-games-qa-tester-newton-frodsham",
