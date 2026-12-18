@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-17T22:06:10.978Z",
+  "updated": "2026-12-18T05:23:18.248Z",
   "count": 12,
   "jobs": [
+    {
+      "id": "texas-sports-academy-main-vr-app-qa-tester-uk",
+      "title": "VR App QA Tester",
+      "company": "Texas Sports Academy Main",
+      "location": "UK",
+      "region": "",
+      "remote": true,
+      "level": "Junior",
+      "language": false,
+      "discipline": "QA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "posted": "2026-12-18T03:08:53.000Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6009071438?utm_medium=api&utm_source=47351df2",
+      "source": "Adzuna",
+      "description": "Quality assurance for VR educational games in a school setting. What you will do Play every game and update before students do Test new builds on Meta Quest daily Write clear bug reports with steps to reproduce What they look for Game or app testing experience Meta Quest headset experience Experience with bug tracking tools Nice to have AI tools knowledge Clear space for headset testing Benefits…"
+    },
     {
       "id": "noir-net-developer-graduate-junior-monument-central-london",
       "title": ".NET Developer, Graduate / Junior",
@@ -120,23 +137,6 @@
       "url": "https://www.adzuna.co.uk/jobs/details/5982521102?utm_medium=api&utm_source=47351df2",
       "source": "Adzuna",
       "description": "ACM - Associate Lecturer in Games - Design Contract: Casual Contract/ Hourly Paid Lecturer (HPL) Application Screening To commence: January 2027 Start date: Estimated February 2027 (TBC) Location: To be at Guildford and London ACM Campus ROLE PURPOSE: You will teach Game design, prototyping, level design, play testing and iterative project development. Deliver inclusive, practical and…"
-    },
-    {
-      "id": "coinbase-brand-partnership-associate-esports-gaming-internet-culture-uk",
-      "title": "Brand Partnership Associate - esports, Gaming & Internet Culture",
-      "company": "Coinbase",
-      "location": "UK",
-      "region": "",
-      "remote": false,
-      "level": "Junior",
-      "language": false,
-      "discipline": "Other",
-      "salaryMin": null,
-      "salaryMax": null,
-      "posted": "2026-11-28T15:00:23.000Z",
-      "url": "https://www.adzuna.co.uk/jobs/details/5981871445?utm_medium=api&utm_source=47351df2",
-      "source": "Adzuna",
-      "description": "Owns coordination and operational execution across the company&x27;s gaming and crypto portfolio including partnerships with gaming companies and creators. What you will do Develop and maintain relationships with gaming partners and support brand initiatives Support GTM strategy for marquee moments and build season recaps What they look for 2 years of experience in esports, gaming marketing, or…"
     },
     {
       "id": "realityjam-junior-game-developer-uk",
