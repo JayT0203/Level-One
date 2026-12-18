@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-18T05:23:18.248Z",
-  "count": 12,
+  "updated": "2026-12-18T12:45:36.204Z",
+  "count": 13,
   "jobs": [
+    {
+      "id": "testronic-lqa-game-tester-with-czech-london-uk",
+      "title": "LQA Game Tester with Czech",
+      "company": "Testronic",
+      "location": "London, UK",
+      "region": "London",
+      "remote": false,
+      "level": "Junior",
+      "language": true,
+      "discipline": "QA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "posted": "2026-12-18T12:41:38.000Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6009640913?utm_medium=api&utm_source=47351df2",
+      "source": "Adzuna",
+      "description": "Testronic is a global leader in Quality Assurance and technology services for the games and entertainment industries. We work with some of the world's leading game developers and publishers, providing Functional QA, Compliance QA, Localization QA, Compatibility QA, and other specialized services. With diverse teams across Europe, Asia, and North America, we foster an inclusive, collaborative…"
+    },
     {
       "id": "texas-sports-academy-main-vr-app-qa-tester-uk",
       "title": "VR App QA Tester",
