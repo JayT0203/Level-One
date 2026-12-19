@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-18T21:59:36.090Z",
-  "count": 13,
+  "updated": "2026-12-19T05:12:39.514Z",
+  "count": 14,
   "jobs": [
+    {
+      "id": "astrid-entertainment-development-qa-tester-uk",
+      "title": "Development QA Tester",
+      "company": "Astrid Entertainment",
+      "location": "UK",
+      "region": "",
+      "remote": false,
+      "level": "Junior",
+      "language": false,
+      "discipline": "QA",
+      "salaryMin": null,
+      "salaryMax": null,
+      "posted": "2026-12-18T19:42:15.000Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6010089007?utm_medium=api&utm_source=47351df2",
+      "source": "Adzuna",
+      "description": "We're a small, thoughtful team pushing boundaries in gaming and IP. We're looking for a Development QA Tester to join our cross-discipline team while our project is in pre-production. You'll love co-op games that give players creative tools, and you'll enjoy finding the edges of open-ended, systemic gameplay. You'll be our second QA, working directly alongside the QA Manager. You won't sit at the…"
+    },
     {
       "id": "testronic-lqa-game-tester-with-czech-london-uk",
       "title": "LQA Game Tester with Czech",
