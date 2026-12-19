@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-19T12:07:18.018Z",
-  "count": 13,
+  "updated": "2026-12-19T17:05:13.802Z",
+  "count": 14,
   "jobs": [
+    {
+      "id": "crystal-dynamics-production-intern-summer-2027-uk",
+      "title": "Production Intern [Summer 2027]",
+      "company": "Crystal Dynamics",
+      "location": "UK",
+      "region": "",
+      "remote": true,
+      "level": "Intern",
+      "language": false,
+      "discipline": "Production",
+      "salaryMin": null,
+      "salaryMax": null,
+      "posted": "2026-12-19T15:09:42.000Z",
+      "url": "https://www.adzuna.co.uk/jobs/details/6011338387?utm_medium=api&utm_source=47351df2",
+      "source": "Adzuna",
+      "description": "Remote work with occasional on-site requirements, collaborating with experienced mentors. What you will do Use industry-standard tools like Unreal Engine, Jira, and Confluence Participate in various aspects of game production Support producers with scheduling and task management Assist with production planning and workflow improvements What they look for College junior or senior in game…"
+    },
     {
       "id": "astrid-entertainment-development-qa-tester-uk",
       "title": "Development QA Tester",
