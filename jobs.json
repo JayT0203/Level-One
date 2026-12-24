@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T06:04:41.070Z",
-  "count": 14,
+  "updated": "2026-12-24T13:54:09.006Z",
+  "count": 13,
   "jobs": [
     {
       "id": "wme-intern-img-licensing-gaming-entertainment-london-uk",
@@ -100,7 +100,7 @@
       "salaryMin": 35000,
       "salaryMax": 45000,
       "posted": "2026-12-14T12:37:06.000Z",
-      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003668115?se=xiC_wF__8RGmoow9QmpL0Q&utm_medium=api&utm_source=47351df2&v=95E687D06D2B87239511B2E39C3E278061080B12",
+      "url": "https://www.adzuna.co.uk/jobs/land/ad/6003668115?se=nPKlY6H_8RGZYdK6z4Ms1g&utm_medium=api&utm_source=47351df2&v=95E687D06D2B87239511B2E39C3E278061080B12",
       "source": "Adzuna",
       "description": ".NET Developer, Graduate / Junior - Computer Gaming Company - London (Tech stack: Graduate / Junior .NET Developer, .NET 10.0, ASP.NET Core, C# 14, Azure, Angular 21, Vue.js, TypeScript, Multithreading, RESTful, ASP.NET Core Web API, EF Core 10.0, Programmer, Full Stack Engineer, Architect, Graduate / Junior .NET Developer) Having sold over 100 million games consoles and over 500 million games…"
     },
@@ -222,23 +222,6 @@
       "url": "https://careers.bulkhead.com/jobs/8592404-junior-environment-artist",
       "source": "Bulkhead careers",
       "description": "<p>As a <strong>Junior Environment Artist</strong> at <strong>BULKHEAD</strong>, you’ll be building on your foundational industry experience to help shape immersive and visually engaging environments. Working alongside more Senior team members, you’ll contribute to the creation of props, modular assets, and larger environment scenes that align with the project’s artistic and technical…"
-    },
-    {
-      "id": "bulkhead-junior-qa-tester-derby",
-      "title": "JUNIOR QA TESTER",
-      "company": "Bulkhead",
-      "location": "Derby",
-      "region": "East Midlands",
-      "remote": false,
-      "level": "Junior",
-      "language": false,
-      "discipline": "QA",
-      "salaryMin": null,
-      "salaryMax": null,
-      "posted": "2026-10-14T11:27:40.000Z",
-      "url": "https://careers.bulkhead.com/jobs/8545451-junior-qa-tester",
-      "source": "Bulkhead careers",
-      "description": "<p>BULKHEAD are looking for a Junior QA Tester to help ensure Wardogs delivers a great player experience. You’ll play a key role in identifying bugs, testing fixes and monitoring build quality, working closely with developers across multiple disciplines.</p><p>At BULKHEAD, our QA team is embedded within development, meaning you’ll work directly with the people building the game. You’ll stay up to…"
     }
   ]
 }
